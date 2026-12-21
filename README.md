@@ -1,4 +1,4 @@
-# Holaa!!!
+# Holaa!
 
 Soy Franco Avellaneda, estudiante de ingeniería en Informática. Actualmente estoy en búsqueda de mi primer empleo en IT. Armé este portfolio para mostrar mis proyectos y progresos.
 
