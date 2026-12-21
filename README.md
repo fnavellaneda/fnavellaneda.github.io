@@ -1,16 +1,13 @@
-## Hi there 👋
+# Holaa!!!
 
-<!--
-**fnavellaneda/fnavellaneda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy Franco Avellaneda, estudiante de ingeniería en Informática. Actualmente estoy en búsqueda de mi primer empleo en IT. Armé este portfolio para mostrar mis proyectos y progresos.
 
-Here are some ideas to get you started:
+## ¿Cómo lo hice?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+No le di mucha vuelta al asunto; usé **Hugo**, con el tema **Blowfish** edite los parámetros con el Markdown del sitio y lo adapte a mí gusto. 
+
+Además, me interesaba desplegar. Por lo cual, utilice **GitHub Actions**, con esto aplique CI/CD para compilar, probar desplegar e integrar el código.
+
+## Sigo aprendiendo y desarrollando mis proyectos.
+
+Conforme aprenda va a seguir cambiando. Si tenés alguna duda o sugerencia: escribime! :⁠-⁠)
