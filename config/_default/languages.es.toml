@@ -1,0 +1,29 @@
+disabled = false
+locale = "en"
+label = "Español"
+weight = 1
+title = "Franco Avellaneda"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+   logo = "img/logo.png"
+   secondaryLogo = "img/secondary-logo.png"
+   description = "My awesome website"
+   copyright = ""
+
+ [params.author]
+  name = "Franco Avellaneda"
+  email = "francoavellaneda773@gmail.com"
+  image = "img/fn1.jpg"
+#   imageQuality = 96
+  headline = "Estudiante de Ingeniería en Informática | Infraestructura y redes"
+  bio = "A little bit about you"
+  links = [
+   { email = "francoavellaneda773@gmail.com" },
+    { github = "https://github.com/fnavellaneda" },
+    { linkedin = "https://www.linkedin.com/in/franco-avellaneda-2b8015352/" },
+    { whatsapp = "https://wa.me/1136310348" },
+   ]
