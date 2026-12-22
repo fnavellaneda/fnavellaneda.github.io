@@ -1,5 +1,0 @@
-+++
-date = '2026-12-21T17:57:44Z'
-draft = true
-title = 'Infralab'
-+++
