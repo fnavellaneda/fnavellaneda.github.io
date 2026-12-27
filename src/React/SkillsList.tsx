@@ -16,7 +16,7 @@ const SkillsList = () => {
   const [openItem, setOpenItem] = useState<string | null>(null);
 
   const skills = {
-    "Redes": ["RIP v2 y BGP-4 con FRRouting", "Laboratorio de redes y fibra óptica"],
+    "Redes": ["OSPF y BGP con FRRouting, VPN WireGuard", "Laboratorio de redes y fibra óptica"],
     "Linux": ["Debian Server y SSH", "Servicios con Docker"],
     "Automatización": ["Ansible y Terraform", "Monitoreo con Prometheus y Grafana"],
   };
